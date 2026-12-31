@@ -476,8 +476,7 @@
         setAuthLabels();
         renderAuthAccount(session);
         showAuthView("account");
-        var message = "Login confirmado! Sua licença Plus está ativa.";
-        if (authPendingDownload) message = "Login confirmado! Baixe o exe do Plus no botão abaixo.";
+        var message = "Login confirmado! Escolha abaixo a versão Plus para Windows ou Linux.";
         authPendingDownload = false;
         setAuthNotice("");
         setAuthSuccess(message);
@@ -545,11 +544,11 @@
         closeAuth();
         return;
       }
-      var plusLink = target.closest('a[data-download="plus"]');
+      var plusLink = target.closest('a[data-download="plus"], a[data-download="linux_x64"], a[data-download="linux_arm64"]');
       if (plusLink && !authSession) {
         event.preventDefault();
         authPendingDownload = true;
-        openAuth({ notice: "Entre na sua conta Plus para liberar o download do exe." });
+        openAuth({ notice: "Entre na sua conta Plus para liberar os downloads do Plus (Windows e Linux)." });
       }
     });
 
