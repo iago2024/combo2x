@@ -8,8 +8,8 @@
       "product": "Combo2X Free",
       "version": "2.5.4",
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.4/Combo2X-Free-v2.5.4.exe",
-      "sha256": "ce14f8999572814e315d6606c66e898ffe3bbbcec8907dcf9ffb24ae85b9b59c",
-      "size": 485729280
+      "sha256": "f84bb19e40e4778364f1fb77540df31aea0da633fc2c6d0257e01f94fc2054b5",
+      "size": 441245184
     },
     "plus": {
       "product": "Combo2X Plus",
@@ -17,6 +17,13 @@
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.4/Combo2X-Plus-v2.5.4.exe",
       "sha256": "bba531b36daee42de855065bf2b6205d49f61c684b292473c0b43be2c67da3b8",
       "size": 485729280
+    },
+    "apk": {
+      "product": "Combo2X Free Android",
+      "version": "2.5.5",
+      "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.4/ComboCodexDev-Android-v2.5.5.apk",
+      "sha256": "fea5e09ac900bb2115128c0bc6733e480a43045f4fd9acecbc6ffd85638b4010",
+      "size": 2201319
     }
   }
 }
