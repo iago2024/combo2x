@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "version": "2.5.4",
+  "released": "2026-12-30",
+  "notes": "Recuperação de limite grátis reforçada no padrão Rune 2.67.0: espera as conversas ativas, troca a rota, testa o IP novo numa sessão descartável e retoma a conversa sozinha, compactando o contexto quando necessário. São 15 tentativas por episódio, ajustáveis de 1 a 30 nas configurações. A barra de egresso agora traz WARP, Tor, Proxy e Psiphon, com Auto-rotate, Change IP e Status. O exe também verifica sozinho se há uma versão nova publicada no site.",
+  "downloads": {
+    "free": {
+      "product": "Combo2X Free",
+      "version": "2.5.4",
+      "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.4/Combo2X-Free-v2.5.4.exe",
+      "sha256": "ce14f8999572814e315d6606c66e898ffe3bbbcec8907dcf9ffb24ae85b9b59c",
+      "size": 485729280
+    },
+    "plus": {
+      "product": "Combo2X Plus",
+      "version": "2.5.4",
+      "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.4/Combo2X-Plus-v2.5.4.exe",
+      "sha256": "bba531b36daee42de855065bf2b6205d49f61c684b292473c0b43be2c67da3b8",
+      "size": 485729280
+    }
+  }
+}
