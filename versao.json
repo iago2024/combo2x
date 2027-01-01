@@ -1,43 +1,43 @@
 {
   "schema": 1,
   "version": "2.5.5",
-  "released": "2026-12-31",
-  "notes": "Combo2X v2.5.5: Barra flutuante Ok Combo no topo (sempre visível mesmo minimizado), voz pt-BR em tempo real + modo contínuo (ativar combo voz), SkyDive flutuante no Plus, Minijogos embutido, QR Code corrigido e versões Free/Plus para Windows, Linux x64/arm64 e Android.",
+  "released": "2027-01-01",
+  "notes": "Combo2X v2.5.5: DeepSeek Privado Plus (8 modelos via API privada exclusivos do Plano Plus no Windows, Linux x64/arm64 e Android APK), barra flutuante Ok Combo com voz da IA em pt-BR, modo Auto Psiphon/WARP, Orquestrador Combo 2X, Minijogos embutido e QR Code corrigido.",
   "downloads": {
     "free": {
       "product": "Combo2X Free",
       "version": "2.5.5",
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.5/Combo2X-Free-v2.5.5.exe",
-      "sha256": "1909870bce710d258cf3ba6842a81c012ee25b9c40a4e5f3ddae51f7ae7dd04d",
-      "size": 439833724
+      "sha256": "dae83f3374984ee32e2939678143c622fc815c4850ba2440851471e91c1992f3",
+      "size": 439853998
     },
     "plus": {
       "product": "Combo2X Plus",
       "version": "2.5.5",
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.5/Combo2X-Plus-v2.5.5.exe",
-      "sha256": "1909870bce710d258cf3ba6842a81c012ee25b9c40a4e5f3ddae51f7ae7dd04d",
-      "size": 439833724
+      "sha256": "3144143c236ce8f39ea48b155c674474568cbae7e6aaf5a9633598ce8e6a9713",
+      "size": 439854921
     },
     "apk": {
-      "product": "Combo2X Free Android",
+      "product": "Combo2X Android",
       "version": "2.5.5",
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.5/ComboCodexDev-Android-v2.5.5.apk",
-      "sha256": "fea5e09ac900bb2115128c0bc6733e480a43045f4fd9acecbc6ffd85638b4010",
-      "size": 2201319
+      "sha256": "55d81313db4336f7727efad48f18e08282e880d391ecc83b107b527833d4962c",
+      "size": 2205415
     },
     "linux_x64": {
       "product": "Combo2X Plus Linux x64",
       "version": "2.5.5",
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.5/Combo2X-Plus-v2.5.5-linux-x64.tar.gz",
-      "sha256": "0480f543ec9597504ba12656d57ead0685ced8e6ea65eced9ed73d8272d90645",
-      "size": 331558847
+      "sha256": "460c7711579e0d1a2443ec26ea95eb6b4e989e75b03ca5048216f1cd51d46c73",
+      "size": 331568929
     },
     "linux_arm64": {
       "product": "Combo2X Plus Linux arm64",
       "version": "2.5.5",
       "url": "https://github.com/iago2024/combo2x/releases/download/v2.5.5/Combo2X-Plus-v2.5.5-linux-arm64.tar.gz",
-      "sha256": "5c7aba1dea06abb0a02fa2924d421c848588e375e8668b1ba9b2d0fc49d9e400",
-      "size": 330729199
+      "sha256": "bd16e71745a4932b4ffa5e422cf7a85f31435187df727eb5c04f174be9b2b3a9",
+      "size": 330736306
     },
     "linux_free_x64": {
       "product": "Combo2X Free Linux x64",
