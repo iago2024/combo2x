@@ -8,15 +8,15 @@
                                    "product":  "Combo2X Free",
                                    "version":  "2.5.7",
                                    "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Free-v2.5.7.exe",
-                                   "sha256":  "f061708b8d5ca160738001e4756d1872b8bc28088c771ce4cf9f1a583acc643b",
-                                   "size":  439859506
+                                   "sha256":  "c7987474552dfcd26533ca289d69b231ec3c0ce69f4d355272f9cb646fc32a6e",
+                                   "size":  439857509
                                },
                       "plus":  {
                                    "product":  "Combo2X Plus",
                                    "version":  "2.5.7",
                                    "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Plus-v2.5.7.exe",
-                                   "sha256":  "f061708b8d5ca160738001e4756d1872b8bc28088c771ce4cf9f1a583acc643b",
-                                   "size":  439859506
+                                   "sha256":  "c7987474552dfcd26533ca289d69b231ec3c0ce69f4d355272f9cb646fc32a6e",
+                                   "size":  439857509
                                },
                       "apk":  {
                                   "product":  "Combo2X Android",
@@ -29,29 +29,29 @@
                                         "product":  "Combo2X Plus Linux x64",
                                         "version":  "2.5.7",
                                         "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Plus-v2.5.7-linux-x64.tar.gz",
-                                        "sha256":  "66b9eeb9dba8533d477226dd56768595028367821b204b9aaaecb822e6072790",
-                                        "size":  331609462
+                                        "sha256":  "170ab7fa8a08efc38af9b769104243806d4ea1f31d3e95db09c5211a99617025",
+                                        "size":  331616486
                                     },
                       "linux_arm64":  {
                                           "product":  "Combo2X Plus Linux arm64",
                                           "version":  "2.5.7",
                                           "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Plus-v2.5.7-linux-arm64.tar.gz",
-                                          "sha256":  "29d7598697d43403fcd08a9d00845ef2a0cd3e69d32faca4b6b1f05f89f25e07",
-                                          "size":  330723438
+                                          "sha256":  "5b3fabb181ba536e4634db19265de5ebe70e9fc380665b94e7e966b3c37a277f",
+                                          "size":  330712457
                                       },
                       "linux_free_x64":  {
                                              "product":  "Combo2X Free Linux x64",
                                              "version":  "2.5.7",
                                              "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Free-v2.5.7-linux-x64.tar.gz",
-                                             "sha256":  "66b9eeb9dba8533d477226dd56768595028367821b204b9aaaecb822e6072790",
-                                             "size":  331609462
+                                             "sha256":  "170ab7fa8a08efc38af9b769104243806d4ea1f31d3e95db09c5211a99617025",
+                                             "size":  331616486
                                          },
                       "linux_free_arm64":  {
                                                "product":  "Combo2X Free Linux arm64",
                                                "version":  "2.5.7",
                                                "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Free-v2.5.7-linux-arm64.tar.gz",
-                                               "sha256":  "29d7598697d43403fcd08a9d00845ef2a0cd3e69d32faca4b6b1f05f89f25e07",
-                                               "size":  330723438
+                                               "sha256":  "5b3fabb181ba536e4634db19265de5ebe70e9fc380665b94e7e966b3c37a277f",
+                                               "size":  330712457
                                            }
                   }
 }
