@@ -1,57 +1,57 @@
 {
     "schema":  1,
-    "version":  "2.5.7",
+    "version":  "2.5.8",
     "released":  "2027-01-01",
-    "notes":  "Combo2X v2.5.7: nova URL DeepSeek Privado (10 modelos: 30 min no Free + 1h de espera, ilimitado no Plus), limpeza automática de versões antigas ao atualizar e microfone PT-BR automático.",
+    "notes":  "Combo2X v2.5.8: Aba de Jogos meio a meio (50/50 com o chat da IA + auto-fullscreen do jogo), Auto-Modo Inteligente por tarefa (code, minimal, darkmoon, decepticon, reelforge, affiliate), DeepSeek Privado (10 modelos: 30m Free + 1h espera / ilimitado Plus) e auto-updater com limpeza automática.",
     "downloads":  {
                       "free":  {
                                    "product":  "Combo2X Free",
-                                   "version":  "2.5.7",
-                                   "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Free-v2.5.7.exe",
-                                   "sha256":  "c7987474552dfcd26533ca289d69b231ec3c0ce69f4d355272f9cb646fc32a6e",
-                                   "size":  439857509
+                                   "version":  "2.5.8",
+                                   "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/Combo2X-Free-v2.5.8.exe",
+                                   "sha256":  "9d6332a5b6be5581359a81b3a5d9e7dced27c5700f1bd5006d74f8ad51db0be7",
+                                   "size":  439863430
                                },
                       "plus":  {
                                    "product":  "Combo2X Plus",
-                                   "version":  "2.5.7",
-                                   "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Plus-v2.5.7.exe",
-                                   "sha256":  "c7987474552dfcd26533ca289d69b231ec3c0ce69f4d355272f9cb646fc32a6e",
-                                   "size":  439857509
+                                   "version":  "2.5.8",
+                                   "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/Combo2X-Plus-v2.5.8.exe",
+                                   "sha256":  "9d6332a5b6be5581359a81b3a5d9e7dced27c5700f1bd5006d74f8ad51db0be7",
+                                   "size":  439863430
                                },
                       "apk":  {
                                   "product":  "Combo2X Android",
-                                  "version":  "2.5.7",
-                                  "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/ComboCodexDev-Android-v2.5.7.apk",
-                                  "sha256":  "2e19d140f8578fc3bf533d8748589c6a6e05bee34602d225d0c85aac0f905711",
+                                  "version":  "2.5.8",
+                                  "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/ComboCodexDev-Android-v2.5.8.apk",
+                                  "sha256":  "9db6e8b0a3994f9b86155e03a7d0f85b4a5e81d4b366bc416824b80c66577b16",
                                   "size":  2205415
                               },
                       "linux_x64":  {
                                         "product":  "Combo2X Plus Linux x64",
-                                        "version":  "2.5.7",
-                                        "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Plus-v2.5.7-linux-x64.tar.gz",
-                                        "sha256":  "170ab7fa8a08efc38af9b769104243806d4ea1f31d3e95db09c5211a99617025",
-                                        "size":  331616486
+                                        "version":  "2.5.8",
+                                        "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/Combo2X-Plus-v2.5.8-linux-x64.tar.gz",
+                                        "sha256":  "3234a0056211e229bf03258498d3e49c41e0ad4a7f6c09f189c8ef950cd7e212",
+                                        "size":  331593640
                                     },
                       "linux_arm64":  {
                                           "product":  "Combo2X Plus Linux arm64",
-                                          "version":  "2.5.7",
-                                          "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Plus-v2.5.7-linux-arm64.tar.gz",
-                                          "sha256":  "5b3fabb181ba536e4634db19265de5ebe70e9fc380665b94e7e966b3c37a277f",
-                                          "size":  330712457
+                                          "version":  "2.5.8",
+                                          "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/Combo2X-Plus-v2.5.8-linux-arm64.tar.gz",
+                                          "sha256":  "6cd132e9b306f3ec5afd3851db1cf199f911ab60cb20357209d32e8256342f31",
+                                          "size":  330719186
                                       },
                       "linux_free_x64":  {
                                              "product":  "Combo2X Free Linux x64",
-                                             "version":  "2.5.7",
-                                             "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Free-v2.5.7-linux-x64.tar.gz",
-                                             "sha256":  "170ab7fa8a08efc38af9b769104243806d4ea1f31d3e95db09c5211a99617025",
-                                             "size":  331616486
+                                             "version":  "2.5.8",
+                                             "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/Combo2X-Free-v2.5.8-linux-x64.tar.gz",
+                                             "sha256":  "3234a0056211e229bf03258498d3e49c41e0ad4a7f6c09f189c8ef950cd7e212",
+                                             "size":  331593640
                                          },
                       "linux_free_arm64":  {
                                                "product":  "Combo2X Free Linux arm64",
-                                               "version":  "2.5.7",
-                                               "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.7/Combo2X-Free-v2.5.7-linux-arm64.tar.gz",
-                                               "sha256":  "5b3fabb181ba536e4634db19265de5ebe70e9fc380665b94e7e966b3c37a277f",
-                                               "size":  330712457
+                                               "version":  "2.5.8",
+                                               "url":  "https://github.com/iago2024/combo2x/releases/download/v2.5.8/Combo2X-Free-v2.5.8-linux-arm64.tar.gz",
+                                               "sha256":  "6cd132e9b306f3ec5afd3851db1cf199f911ab60cb20357209d32e8256342f31",
+                                               "size":  330719186
                                            }
                   }
 }
